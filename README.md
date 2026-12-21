@@ -8,106 +8,39 @@
 
 <br />
 
-Computer Engineering graduate and published AI researcher building **Deep Learning**, **Computer Vision**, and **Full-Stack** systems—from benchmarked research models to deployed web, mobile, and desktop products.
+Computer Engineering graduate and published AI researcher turning **Deep Learning** and **Computer Vision** models into production-ready systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ali-yildiz-dev/)
-[![Publication](https://img.shields.io/badge/Annals_of_Anatomy-DOI_2026-0284C7?style=for-the-badge&logo=doi&logoColor=white)](https://doi.org/10.1016/j.aanat.2026.152803)
 
 </div>
 
 ---
 
-## Tech Stack
-
-<div align="center">
-
-**AI, Deep Learning & Computer Vision**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Languages, Backend, Web & Mobile**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-087EA4?style=for-the-badge&logo=react&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-**Databases, Cloud & DevOps**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-## Featured Projects
+## Publications
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🐑 Sheep Face Identification
-Benchmarked **17 CNN architectures** with fine-tuning, built a **Stacked Ensemble (EfficientNetB1 + B2 + DenseNet201)**, and packaged inference in a multi-threaded **PyQt5** desktop app.
+**Automatic Tooth Segmentation & Age Estimation in Sheep**
+<br />
+*Annals of Anatomy*, Vol. 265, 152803 (2026) · P. Cihan, **A. Yıldız**, A. Baysan
 
-[![Repository](https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AliYldzz/KoyunKimliklendirme)
+Automated **YOLOv8** tooth segmentation paired with transfer-learning CNN classification (**EfficientNetB0: 95% accuracy**), deployed as a containerized GUI application.
 
-</td>
-<td width="50%" valign="top">
-
-### 📈 SmartStockAI
-Hybrid **Java 17 / Spring Boot** + **Python (Scikit-learn)** 7-day demand forecasting platform with **MongoDB Atlas**, **React + Chart.js** SaaS dashboard, and unified **Docker** deployment.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-0284C7?style=flat-square&logo=vercel&logoColor=white)](https://smart-stock-ai-gamma.vercel.app)
-[![Repository](https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AliYldzz/smart-stock-ai)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 Sınav Yol Arkadaşım
-Cross-platform (**React + Vite** & **React Native / Expo**) YKS study planner built in **Up School**, featuring adaptive scheduling and a **Gemini 1.5 Flash Vision (OCR)** solver on serverless **Supabase**.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-059669?style=flat-square&logo=vercel&logoColor=white)](https://up-school-app-preneur-project.vercel.app)
-[![Repository](https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AliYldzz/SinavArkadasim)
+[![Paper](https://img.shields.io/badge/Paper-DOI-0F172A?style=flat-square&logo=doi&logoColor=38BDF8)](https://doi.org/10.1016/j.aanat.2026.152803)
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Yeşil Priz
-Carbon-aware smart charging scheduler (Hackathon) using live **EPİAŞ (`eptr2`)** grid & market data with **Streamlit** and **Plotly** to optimize EV and device charging for renewable share and cost savings.
+**Sheep Face Identification via Multi-Model Ensemble Learning**
+<br />
+*Annals of Anatomy*, Vol. 265, 152805 (2026) · P. Cihan, Z. B. Ozger, **A. Yıldız**
 
-[![Repository](https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AliYldzz/yesil-priz)
+Systematic evaluation of **17 CNN architectures** with fine-tuning and a **Stacked Ensemble (EfficientNetB1 + B2 + DenseNet201)** deployed in a **PyQt5** desktop app.
+
+[![ScienceDirect](https://img.shields.io/badge/Paper-ScienceDirect-0F172A?style=flat-square&logo=elsevier&logoColor=FF6C00)](https://www.sciencedirect.com/science/article/abs/pii/S0940960226000269)
+[![Code](https://img.shields.io/badge/Code-GitHub-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/AliYldzz/KoyunKimliklendirme)
 
 </td>
 </tr>
@@ -115,13 +48,59 @@ Carbon-aware smart charging scheduler (Hackathon) using live **EPİAŞ (`eptr2`)
 
 ---
 
-## Publication
+## Tech Stack
 
-> [**Image processing-based automatic tooth segmentation and age estimation in sheep using deep learning**](https://doi.org/10.1016/j.aanat.2026.152803)
->
-> P. Cihan, **A. Yıldız**, A. Baysan · *Annals of Anatomy – Anatomischer Anzeiger*, Vol. 265, 152803 (2026) · `DOI: 10.1016/j.aanat.2026.152803`
->
-> Automated **YOLOv8** tooth segmentation + transfer-learning CNN classification (**EfficientNetB0: 95% accuracy**), deployed as a containerized GUI application.
+<table>
+<tr>
+<td width="19%"><b>AI &amp; Vision</b></td>
+<td>
+  <img src="https://img.shields.io/badge/TensorFlow-0F172A?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-0F172A?style=for-the-badge&logo=keras&logoColor=D00000" alt="Keras" />
+  <img src="https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-0F172A?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/YOLOv8-0F172A?style=for-the-badge&logo=ultralytics&logoColor=38BDF8" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=818CF8" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+</td>
+</tr>
+<tr>
+<td><b>Languages</b></td>
+<td>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Dart-0F172A?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />
+</td>
+</tr>
+<tr>
+<td><b>Frameworks</b></td>
+<td>
+  <img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="React Native & Expo" />
+  <img src="https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Plotly-0F172A?style=for-the-badge&logo=plotly&logoColor=6366F1" alt="Plotly" />
+  <img src="https://img.shields.io/badge/PyQt5-0F172A?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt5" />
+</td>
+</tr>
+<tr>
+<td><b>Data &amp; Cloud</b></td>
+<td>
+  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Render-0F172A?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" />
+  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+</td>
+</tr>
+</table>
 
 ---
 
