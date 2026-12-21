@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 78" width="900" height="78" role="img" aria-label="Let's build something intelligent">
+  <defs>
+    <linearGradient id="fbg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="fline-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="65%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="77" rx="12" fill="url(#fbg-dark)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="120" y="0.5" width="660" height="2" fill="url(#fline-dark)"/>
+  <text x="450" y="34" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Let's build something intelligent.</text>
+  <text x="450" y="56" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8" letter-spacing="0.8">research · experimentation · production engineering</text>
+</svg>
