@@ -59,20 +59,10 @@ Systematic evaluation of **17 CNN architectures** with fine-tuning and a **Stack
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,java,ts,js,react,fastapi,spring,vite,postgres,mongodb,sqlite,supabase,docker,git&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,java,ts,js,react,fastapi,spring,vite,postgres,mongodb,sqlite,supabase,docker,git&perline=9&theme=light" />
-  <img alt="Core Tech Stack" src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,java,ts,js,react,fastapi,spring,vite,postgres,mongodb,sqlite,supabase,docker,git&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="Ali Yıldız — Engineering Tech Stack" src="./assets/stack-dark.svg" width="100%" />
 </picture>
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/YOLOv8-0F172A?style=for-the-badge&logo=ultralytics&logoColor=38BDF8" alt="YOLOv8" />
-<img src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" alt="Gemini API" />
-<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=818CF8" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
-<img src="https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Plotly-0F172A?style=for-the-badge&logo=plotly&logoColor=6366F1" alt="Plotly" />
-<img src="https://img.shields.io/badge/PyQt5-0F172A?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt5" />
 
 </div>
 
