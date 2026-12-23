@@ -24,33 +24,15 @@ Computer Engineering graduate and published AI researcher turning **Deep Learnin
 
 ## Publications
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**1. Image processing-based automatic tooth segmentation and age estimation in sheep using deep learning**
+- *Annals of Anatomy – Anatomischer Anzeiger*, Vol. 265, 152803 (2026)
+- **Authors:** Pınar Cihan, **Ali Yıldız**, Abdulsamet Baysan
+- **Links:** [DOI: 10.1016/j.aanat.2026.152803](https://doi.org/10.1016/j.aanat.2026.152803)
 
-**Automatic Tooth Segmentation & Age Estimation in Sheep**
-<br />
-*Annals of Anatomy*, Vol. 265, 152803 (2026) · P. Cihan, **A. Yıldız**, A. Baysan
-
-Automated **YOLOv8** tooth segmentation paired with transfer-learning CNN classification (**EfficientNetB0: 95% accuracy**), deployed as a containerized GUI application.
-
-[![Paper](https://img.shields.io/badge/Paper-DOI-0F172A?style=flat-square&logo=doi&logoColor=38BDF8)](https://doi.org/10.1016/j.aanat.2026.152803)
-
-</td>
-<td width="50%" valign="top">
-
-**Sheep Face Identification via Multi-Model Ensemble Learning**
-<br />
-*Annals of Anatomy*, Vol. 265, 152805 (2026) · P. Cihan, Z. B. Ozger, **A. Yıldız**
-
-Systematic evaluation of **17 CNN architectures** with fine-tuning and a **Stacked Ensemble (EfficientNetB1 + B2 + DenseNet201)** deployed in a **PyQt5** desktop app.
-
-[![ScienceDirect](https://img.shields.io/badge/Paper-ScienceDirect-0F172A?style=flat-square&logo=elsevier&logoColor=FF6C00)](https://www.sciencedirect.com/science/article/abs/pii/S0940960226000269)
-[![Code](https://img.shields.io/badge/Code-GitHub-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/AliYldzz/KoyunKimliklendirme)
-
-</td>
-</tr>
-</table>
+**2. Sheep face identification using multi-model deep learning evaluation and ensemble learning**
+- *Annals of Anatomy – Anatomischer Anzeiger*, Vol. 265, 152805 (2026)
+- **Authors:** Pınar Cihan, Zeynep Banu Ozger, **Ali Yıldız**
+- **Links:** [DOI: 10.1016/j.aanat.2026.152805](https://doi.org/10.1016/j.aanat.2026.152805) · [Code (GitHub)](https://github.com/AliYldzz/KoyunKimliklendirme)
 
 ---
 
@@ -74,19 +56,13 @@ Systematic evaluation of **17 CNN architectures** with fine-tuning and a **Stack
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AliYldzz&theme=tokyonight" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AliYldzz&theme=default" />
-    <img alt="Ali Yıldız GitHub Contribution Activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AliYldzz&theme=tokyonight" width="700" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AliYldzz&theme=tokyonight&utcOffset=3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AliYldzz&theme=default&utcOffset=3" />
-    <img alt="Productive Coding Hours (UTC+3)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AliYldzz&theme=tokyonight&utcOffset=3" height="198" />
+    <img alt="Ali Yıldız GitHub Contribution Activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AliYldzz&theme=tokyonight" height="162" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AliYldzz&layout=donut&langs_count=4&exclude_repo=Todo_list_flutter,softwareLanguageTest&hide=html,css,plpgsql&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae&border_color=1a1b27&border_radius=5" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AliYldzz&layout=donut&langs_count=4&exclude_repo=Todo_list_flutter,softwareLanguageTest&hide=html,css,plpgsql&bg_color=ffffff&title_color=2f80ed&text_color=334155&border_color=e4e2e2&border_radius=5" />
-    <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliYldzz&layout=donut&langs_count=4&exclude_repo=Todo_list_flutter,softwareLanguageTest&hide=html,css,plpgsql&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae&border_color=1a1b27&border_radius=5" height="198" />
+    <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliYldzz&layout=donut&langs_count=4&exclude_repo=Todo_list_flutter,softwareLanguageTest&hide=html,css,plpgsql&bg_color=1a1b27&title_color=70a5fd&text_color=38bdae&border_color=1a1b27&border_radius=5" height="162" />
   </picture>
 </p>
 
