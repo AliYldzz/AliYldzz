@@ -22,20 +22,6 @@ Computer Engineering graduate and published AI researcher turning **Deep Learnin
 
 ---
 
-## Achievements
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/trophies-light.svg" />
-  <img alt="Ali Yıldız — Achievements and Milestones" src="./assets/trophies-dark.svg" width="100%" />
-</picture>
-
-</div>
-
----
-
 ## Publications
 
 <table>
@@ -72,46 +58,21 @@ Systematic evaluation of **17 CNN architectures** with fine-tuning and a **Stack
 
 <div align="center">
 
-<sub><b>AI &amp; COMPUTER VISION</b></sub>
-<br />
-<img height="25" src="https://img.shields.io/badge/TensorFlow-0F172A?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
-<img height="25" src="https://img.shields.io/badge/Keras-0F172A?style=for-the-badge&logo=keras&logoColor=D00000" alt="Keras" />
-<img height="25" src="https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
-<img height="25" src="https://img.shields.io/badge/OpenCV-0F172A?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
-<img height="25" src="https://img.shields.io/badge/YOLOv8-0F172A?style=for-the-badge&logo=ultralytics&logoColor=38BDF8" alt="YOLOv8" />
-<img height="25" src="https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
-<img height="25" src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" alt="Gemini API" />
-<img height="25" src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=818CF8" alt="Pandas" />
-<img height="25" src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,java,ts,js,react,fastapi,spring,vite,postgres,mongodb,sqlite,supabase,docker,git&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,java,ts,js,react,fastapi,spring,vite,postgres,mongodb,sqlite,supabase,docker,git&perline=9&theme=light" />
+  <img alt="Core Tech Stack" src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,java,ts,js,react,fastapi,spring,vite,postgres,mongodb,sqlite,supabase,docker,git&perline=9&theme=dark" />
+</picture>
 
-<br />
+<br /><br />
 
-<sub><b>LANGUAGES &amp; FRAMEWORKS</b></sub>
-<br />
-<img height="25" src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-<img height="25" src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-<img height="25" src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-<img height="25" src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-<img height="25" src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-<img height="25" src="https://img.shields.io/badge/Spring_Boot-0F172A?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-<img height="25" src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img height="25" src="https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="React Native & Expo" />
-<img height="25" src="https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-<img height="25" src="https://img.shields.io/badge/Plotly-0F172A?style=for-the-badge&logo=plotly&logoColor=6366F1" alt="Plotly" />
-<img height="25" src="https://img.shields.io/badge/PyQt5-0F172A?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt5" />
-
-<br />
-
-<sub><b>DATA, CLOUD &amp; DEVOPS</b></sub>
-<br />
-<img height="25" src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
-<img height="25" src="https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-<img height="25" src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-<img height="25" src="https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
-<img height="25" src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-<img height="25" src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
-<img height="25" src="https://img.shields.io/badge/Render-0F172A?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" />
-<img height="25" src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/YOLOv8-0F172A?style=for-the-badge&logo=ultralytics&logoColor=38BDF8" alt="YOLOv8" />
+<img src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" alt="Gemini API" />
+<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=818CF8" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+<img src="https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Plotly-0F172A?style=for-the-badge&logo=plotly&logoColor=6366F1" alt="Plotly" />
+<img src="https://img.shields.io/badge/PyQt5-0F172A?style=for-the-badge&logo=qt&logoColor=41CD52" alt="PyQt5" />
 
 </div>
 
